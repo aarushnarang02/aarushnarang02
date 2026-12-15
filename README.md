@@ -36,7 +36,7 @@ I'm drawn to problems where being right matters: a near miss at an intersection,
 
 | where | what |
 |:---|:---|
-| **Amazon** · Eller Immersion Project | Forecasting weather driven delivery capacity loss **5 days ahead** at region level. Distributed lag logistic regression vs. an XGBoost / LightGBM / CatBoost ensemble with monotonic constraints and SHAP, walk forward backtests grouped by storm event, plus a simulation of the Return to Station re-induction cycle. |
+| **Amazon** · Eller Immersion Project | Forecasting tools for multi day severe weather. A delivery model flags bad delivery days **5 days ahead**, and an RTS model predicts packages returned to station undelivered that pile onto the next day. Gradient boosted trees (XGBoost / LightGBM / CatBoost) explained with SHAP and backtested walk forward by storm event, plus a redesigned hold process for undelivered packages and a prototype dashboard tracking capacity, weather risk and backlog. |
 | **Biosphere 2** · AI/ML & Software Engineer | Sensor data quality layer in Oracle SQL over a **26 table** schema and **58 sensors**, tested on **10,000+** real readings, with edge telemetry traced from an in-farm Raspberry Pi (Tailscale, SSE, SQLite) to Spring Boot on AWS ECS Fargate. |
 | **University of Arizona** · MS Data Science | GPA 3.83 · graduating May 2027 |
 
@@ -89,11 +89,12 @@ I'm drawn to problems where being right matters: a near miss at an intersection,
 </p>
 
 ```yaml
-llm_systems:   [RAG, MCP, LangChain, Hugging Face, hybrid search, BM25, reranking, pgvector]
+llm_systems:   [RAG, MCP, Amazon Bedrock, LangChain, Hugging Face, hybrid search, BM25, reranking, pgvector]
 vision:        [YOLO11, ByteTrack, MONAI, timm, Grad-CAM, ONNX, TensorRT]
 modeling:      [XGBoost, LightGBM, CatBoost, SHAP, PyTorch Lightning, Weights & Biases]
 data:          [PostgreSQL, Oracle, Azure SQL, Neo4j, Cassandra, HBase, SQLite]
-ship:          [Docker, GitHub Actions, Cloud Run, ECS Fargate, Azure App Service, Prometheus]
+aws:           [Lambda, API Gateway, DynamoDB, SQS, ECS Fargate, RDS, CloudFormation, CloudWatch, IAM]
+ship:          [Docker, GitHub Actions, Cloud Run, Azure App Service, Prometheus]
 ```
 
 <img src="./assets/divider.svg" width="100%" alt="" />
