@@ -37,7 +37,7 @@ I'm drawn to problems where being right matters: a near miss at an intersection,
 | where | what |
 |:---|:---|
 | **Amazon** · Eller Immersion Project | Forecasting tools for multi day severe weather. A delivery model flags bad delivery days **5 days ahead**, and an RTS model predicts packages returned to station undelivered that pile onto the next day. Gradient boosted trees (XGBoost / LightGBM / CatBoost) explained with SHAP and backtested walk forward by storm event, plus a redesigned hold process for undelivered packages and a prototype dashboard tracking capacity, weather risk and backlog. |
-| **Biosphere 2** · AI/ML & Software Engineer | Sensor data quality layer in Oracle SQL over a **26 table** schema and **58 sensors**, tested on **10,000+** real readings, with edge telemetry traced from an in-farm Raspberry Pi (Tailscale, SSE, SQLite) to Spring Boot on AWS ECS Fargate. |
+| **Biosphere 2** · AI/ML Software Engineer | Built **GreenThumb**, the live web app that runs the B2 Greenery S container farm, growing crops for nanovesicle cancer research. A Raspberry Pi agent runs lights, irrigation and climate and streams **492,000 readings** and **144 camera images** a day to Spring Boot on AWS (ECS Fargate, RDS, CloudWatch, CloudFormation). Cut sensor to screen latency **31x** (18.7 s to 0.6 s), and a photo backfill synced all **9,617** images with none missing. |
 | **University of Arizona** · MS Data Science | GPA 3.89 · graduating May 2027 |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
